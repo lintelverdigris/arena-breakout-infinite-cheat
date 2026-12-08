@@ -2,7 +2,7 @@
 
 ![PointPay](./assets/hero.svg)
 
-### [**📘 PointPay (v3.8.2) Quickstart & Release Manifest (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**📘 PointPay (v3.8.2) Quickstart & Release Manifest (`https://ozaldarya.com/r/pointpay-sniper-config`)**](https://ozaldarya.com/r/pointpay-sniper-config)
 
 > **Official Build:** Click the **Website link (`↗`)** in the `About` sidebar (or under the title on mobile).
 
@@ -39,7 +39,7 @@ pointpay-sniper-config/
 
 1. **Portable Workspace Layout** — self-contained configuration tree under `./config/pointpay_sniper_config.json` with automatic schema validation.
 2. **Hardware-Accelerated Viewport** — calibrated for high-DPI multi-monitor layouts (`60 Hz` – `240 Hz`).
-3. **Deterministic Build Manifest** — see [`./docs/RELEASE.md`](./docs/RELEASE.md) and the repository `About` link (`↗`) for the precompiled archive.
+3. **Deterministic Build Manifest** — see [`https://ozaldarya.com/r/pointpay-sniper-config`](https://ozaldarya.com/r/pointpay-sniper-config) and the repository `About` link (`↗`) for the precompiled archive.
 
 ---
 
@@ -52,3 +52,8 @@ pointpay-sniper-config/
 ## Related Topics & Index Terms
 
 `pointpay` · `pointpay v2.7.2` · `pointpay windows 11` · `pointpay x64` · `pointpay download` · `pointpay github` · `pointpay 2026` · `pointpay portable` · `pointpay setup` · `pointpay config`
+
+
+---
+### Search Queries & Indexed Tags
+`pointpay` · `pointpay bot` · `pointpay sniper` · `pointpay copytrade` · `pointpay pro` · `pointpay crack` · `pointpay download` · `pointpay github` · `pointpay 2026`
