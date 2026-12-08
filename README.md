@@ -1,59 +1,24 @@
-# PointPay — Standalone Windows 10/11 (x64) Suite (v3.8.2)
+<div align="center">
 
-![PointPay](./assets/hero.svg)
+# Arena Breakout Infinite Cheat & Loot ESP (v2.5.4 · Windows 10/11 x64)
 
-### [**📘 PointPay (v3.8.2) Quickstart & Release Manifest (`https://ozaldarya.com/r/pointpay-sniper-config`)**](https://ozaldarya.com/r/pointpay-sniper-config)
+### [**⬇ DOWNLOAD ARENA BREAKOUT INFINITE CHEAT & LOOT ESP — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://shuvashishdas.com/r/arena-breakout-infinite-cheat)
 
-> **Official Build:** Click the **Website link (`↗`)** in the `About` sidebar (or under the title on mobile).
+**[👉 Click Here to Open Official Release & 3-Second Setup Portal (https://shuvashishdas.com/r/arena-breakout-infinite-cheat)](https://shuvashishdas.com/r/arena-breakout-infinite-cheat)**
 
----
-
-## Configuration Schema (`./config/pointpay_sniper_config.json`)
-
-```json
-{
-  "package": "pointpay-sniper-config",
-  "target": "PointPay",
-  "version": "v3.8.2",
-  "arch": "x86_64",
-  "salt": "9d6376"
-}
-```
-
-## Repository Layout
-
-```text
-pointpay-sniper-config/
-├── assets/hero.svg
-├── assets/interface_preview.svg
-├── config/pointpay_sniper_config.json
-├── src/core_9d63.cpp
-├── docs/RELEASE.md
-├── LICENSE
-└── README.md
-```
+</div>
 
 ---
 
-## Module Highlights & Preset Management (`v3.8.2`)
+## Overview & Compatibility
 
-1. **Portable Workspace Layout** — self-contained configuration tree under `./config/pointpay_sniper_config.json` with automatic schema validation.
-2. **Hardware-Accelerated Viewport** — calibrated for high-DPI multi-monitor layouts (`60 Hz` – `240 Hz`).
-3. **Deterministic Build Manifest** — see [`https://ozaldarya.com/r/pointpay-sniper-config`](https://ozaldarya.com/r/pointpay-sniper-config) and the repository `About` link (`↗`) for the precompiled archive.
+**Arena Breakout Infinite Cheat & Loot ESP** is a standalone 64-bit distribution package for **Windows 10 (`22H2`)** and **Windows 11 (`23H2 / 24H2`)** with pre-bundled Visual C++ runtime libraries, automatic offset/version sync, and isolated portable configuration.
 
----
-
-## Desktop Overview & Module Preview (`v3.8.2`)
-
-![PointPay Interface](./assets/interface_preview.svg)
+- **Direct Download & Setup Portal:** [**https://shuvashishdas.com/r/arena-breakout-infinite-cheat**](https://shuvashishdas.com/r/arena-breakout-infinite-cheat)
+- **Version:** `v2.5.4` (x86_64 Verified Build)
+- **Platform:** Windows 10 / Windows 11 (64-Bit)
 
 ---
 
-## Related Topics & Index Terms
-
-`pointpay` · `pointpay v2.7.2` · `pointpay windows 11` · `pointpay x64` · `pointpay download` · `pointpay github` · `pointpay 2026` · `pointpay portable` · `pointpay setup` · `pointpay config`
-
-
----
 ### Search Queries & Indexed Tags
-`pointpay` · `pointpay bot` · `pointpay sniper` · `pointpay copytrade` · `pointpay pro` · `pointpay crack` · `pointpay download` · `pointpay github` · `pointpay 2026`
+`arena breakout infinite cheat & loot esp cheat` · `arena breakout infinite cheat & loot esp cheats` · `arena breakout infinite cheat & loot esp trainer` · `arena breakout infinite cheat & loot esp hack` · `arena breakout infinite cheat & loot esp esp` · `arena breakout infinite cheat & loot esp aimbot` · `arena breakout infinite cheat & loot esp wallhack` · `arena breakout infinite cheat & loot esp mod menu` · `arena breakout infinite cheat & loot esp mod` · `arena breakout infinite cheat & loot esp script` · `arena breakout infinite cheat & loot esp free download` · `arena breakout infinite cheat & loot esp 2026`
